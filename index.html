@@ -69,18 +69,21 @@ nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min
 .facts span{font-size:14px;color:#b4cbbd}
 .heropic{width:100%}
 .cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin-top:12px;text-align:left}
-.more{margin-top:22px;padding-top:18px;border-top:1px solid rgba(201,162,74,.6)}
-.mt{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin-bottom:12px;font-size:14px;color:#b4cbbd}
-.mt b{color:var(--gold);font-size:15px;letter-spacing:.04em}
-.mg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
-.mg .lbl{font-size:9px;padding:3px 6px;top:6px;left:6px;letter-spacing:.12em}
-@media(max-width:480px){.mg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero .more{grid-column:1/-1;margin-top:clamp(8px,2vw,24px);padding-top:clamp(22px,3vw,36px);border-top:1px solid rgba(201,162,74,.6)}
+.mt{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;margin-bottom:16px;font-size:14px;color:#b4cbbd}
+.mt b{color:var(--gold);font-size:clamp(18px,1.8vw,22px);letter-spacing:.02em}
+.mg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mg figure{margin:0;aspect-ratio:3/4;overflow:hidden;background:#111}
+.mg img{width:100%;height:100%;object-fit:cover;display:block}
+.swipe{display:none;font-size:13px;color:#b4cbbd;margin-top:10px}
+@media(max-width:900px){.mg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.mg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px;scrollbar-width:none}.mg::-webkit-scrollbar{display:none}.mg figure{flex:0 0 84%;scroll-snap-align:start}.swipe{display:block}}
 /* compare */
 .pair{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 .pp{position:relative;margin:0;aspect-ratio:3/4;overflow:hidden;background:#111}
 .pp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .pair .ilu{bottom:10px;right:10px}
-.lbl{position:absolute;top:10px;z-index:2;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;background:#fff;color:#111;pointer-events:none}
+.lbl{position:absolute;bottom:10px;z-index:2;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;background:#fff;color:#111;pointer-events:none}
 .lbl.a{left:10px}
 .lbl.d{left:10px;background:#b3121f;color:#fff}
 .ilu{position:absolute;bottom:12px;right:14px;z-index:2;font-size:13px;color:#fff;background:rgba(0,0,0,.55);padding:3px 9px;pointer-events:none}
@@ -188,7 +191,7 @@ nav .wrap{min-height:58px;gap:10px}
 .facts div{padding:14px 10px}
 .facts strong{font-size:22px}
 .facts span{font-size:13px}
-.lbl{font-size:10px;padding:4px 8px;top:8px}
+.lbl{font-size:10px;padding:4px 8px;bottom:8px}
 .lbl.a,.lbl.d{left:8px}
 .ilu{font-size:11px;bottom:8px;right:8px}
 .cap{font-size:13px}
@@ -243,15 +246,16 @@ footer{padding-bottom:90px}
     <div class="heropic">
       <div class="pair" data-f="0"></div>
       <div class="cap"><span>À esquerda a foto comum, à direita uma foto do ensaio de Natal.</span><span>Imagem ilustrativa</span></div>
-      <div class="more">
-        <p class="mt"><b>+ fotos do mesmo ensaio</b><span>Mesma família, cenários e poses diferentes</span></p>
-        <div class="mg">
-          <figure class="pp"><img src="fotos/familia1-extra1.jpg" alt="Ensaio de Natal: casal e bebê deitados no sofá, um sobre o outro"><span class="lbl d">Depois</span></figure>
-          <figure class="pp"><img src="fotos/familia1-extra2.jpg" alt="Ensaio de Natal: casal sentado no sofá olhando para o bebê"><span class="lbl d">Depois</span></figure>
-          <figure class="pp"><img src="fotos/familia1-extra3.jpg" alt="Ensaio de Natal: bebê em pé no sofá entre os pais"><span class="lbl d">Depois</span></figure>
-          <figure class="pp"><img src="fotos/familia1-extra4.jpg" alt="Ensaio de Natal: casal em pé com o bebê no colo, árvores e lanternas ao fundo"><span class="lbl d">Depois</span></figure>
-        </div>
+    </div>
+    <div class="more">
+      <p class="mt"><b>+ fotos do mesmo ensaio</b><span>A mesma família de cima, em cenários e poses diferentes. Imagens ilustrativas.</span></p>
+      <div class="mg">
+        <figure><img src="fotos/familia1-extra1.jpg" alt="Ensaio de Natal: casal e bebê deitados no sofá, um sobre o outro"></figure>
+        <figure><img src="fotos/familia1-extra2.jpg" alt="Ensaio de Natal: casal sentado no sofá olhando para o bebê"></figure>
+        <figure><img src="fotos/familia1-extra3.jpg" alt="Ensaio de Natal: bebê em pé no sofá entre os pais"></figure>
+        <figure><img src="fotos/familia1-extra4.jpg" alt="Ensaio de Natal: casal em pé com o bebê no colo, árvores e lanternas ao fundo"></figure>
       </div>
+      <p class="swipe">Deslize para ver as outras fotos →</p>
     </div>
   </div>
 </header>
@@ -428,8 +432,7 @@ function pair(el, i) {
   const f = FAMS[i], n = i + 1, lazy = i ? ' loading="lazy"' : '';
   el.innerHTML =
     `<figure class="pp"><img src="fotos/familia${n}-antes.jpg" alt="Foto comum: ${f.alt}, ${f.from.toLowerCase()}"${lazy}><span class="lbl a">Antes</span></figure>` +
-    `<figure class="pp"><img src="fotos/familia${n}-depois.jpg" alt="Ensaio de Natal: ${f.alt}"${lazy}><span class="lbl d">Depois</span></figure>` +
-    `<span class="ilu">Imagem ilustrativa</span>`;
+    `<figure class="pp"><img src="fotos/familia${n}-depois.jpg" alt="Ensaio de Natal: ${f.alt}"${lazy}><span class="lbl d">Depois</span></figure>`;
 }
 
 const gal = document.getElementById('gal');
