@@ -210,6 +210,22 @@ footer{padding-bottom:90px}
 .float{width:54px;height:54px;right:14px;bottom:14px}
 }
 @media(max-width:360px){.top{font-size:11.5px;padding:8px 6px}.logo{font-size:13px;letter-spacing:.06em}.navcta{font-size:12px}.hero h1{font-size:27px}}
+/* ampliar foto */
+.mg img,.pp img,.ph img{cursor:zoom-in}
+.mg figure{position:relative}
+.zoomic{position:absolute;right:8px;bottom:8px;width:34px;height:34px;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;pointer-events:none}
+.zoomic svg{width:18px;height:18px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(6,18,12,.96);display:none;grid-template-rows:auto minmax(0,1fr) auto;align-items:center}
+.lb.on{display:grid}
+.lb img{max-width:min(100vw,900px);max-height:100%;width:auto;height:auto;margin:0 auto;display:block;object-fit:contain;user-select:none}
+.lbt{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;color:#d3e2d8;font-size:14px}
+.lbb{display:flex;justify-content:center;gap:12px;padding:12px 12px max(14px,env(safe-area-inset-bottom))}
+.lb button{min-width:48px;height:48px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:600 22px/1 Montserrat,sans-serif;cursor:pointer;padding:0 16px}
+.lb button:hover{background:rgba(255,255,255,.12)}
+.lb button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.lb .x{font-size:26px;border:0}
+.lbc{color:#d3e2d8;font-size:14px;align-self:center;min-width:60px;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -248,14 +264,14 @@ footer{padding-bottom:90px}
       <div class="cap"><span>À esquerda a foto comum, à direita uma foto do ensaio de Natal.</span><span>Imagem ilustrativa</span></div>
     </div>
     <div class="more">
-      <p class="mt"><b>+ fotos do mesmo ensaio</b><span>A mesma família de cima, em cenários e poses diferentes. Imagens ilustrativas.</span></p>
+      <p class="mt"><b>+ fotos do mesmo ensaio</b><span>A mesma família de cima, em cenários e poses diferentes. Clique para ampliar. Imagens ilustrativas.</span></p>
       <div class="mg">
-        <figure><img src="fotos/familia1-extra1.jpg" alt="Ensaio de Natal: casal e bebê deitados no sofá, um sobre o outro"></figure>
-        <figure><img src="fotos/familia1-extra2.jpg" alt="Ensaio de Natal: casal sentado no sofá olhando para o bebê"></figure>
-        <figure><img src="fotos/familia1-extra3.jpg" alt="Ensaio de Natal: bebê em pé no sofá entre os pais"></figure>
-        <figure><img src="fotos/familia1-extra4.jpg" alt="Ensaio de Natal: casal em pé com o bebê no colo, árvores e lanternas ao fundo"></figure>
+        <figure><img src="fotos/familia1-extra1.jpg" alt="Ensaio de Natal: casal e bebê deitados no sofá, um sobre o outro"><span class="zoomic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure>
+        <figure><img src="fotos/familia1-extra2.jpg" alt="Ensaio de Natal: casal sentado no sofá olhando para o bebê"><span class="zoomic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure>
+        <figure><img src="fotos/familia1-extra3.jpg" alt="Ensaio de Natal: bebê em pé no sofá entre os pais"><span class="zoomic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure>
+        <figure><img src="fotos/familia1-extra4.jpg" alt="Ensaio de Natal: casal em pé com o bebê no colo, árvores e lanternas ao fundo"><span class="zoomic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure>
       </div>
-      <p class="swipe">Deslize para ver as outras fotos →</p>
+      <p class="swipe">Deslize para ver as outras fotos → toque para ampliar</p>
     </div>
   </div>
 </header>
@@ -406,6 +422,12 @@ footer{padding-bottom:90px}
   <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.5.7 4.9 2 7L2.7 29.3l6.6-2.1a13.2 13.2 0 0 0 6.7 1.8c7.3 0 13.2-5.9 13.2-13.2S23.3 2.7 16 2.7zm7.7 18.7c-.3.9-1.9 1.8-2.6 1.8-.7.1-1.3.3-4.4-.9-3.7-1.5-6.1-5.3-6.3-5.5-.2-.2-1.5-2-1.5-3.9s1-2.8 1.3-3.2c.3-.4.8-.5 1-.5h.8c.2 0 .6-.1.9.7l1.2 2.9c.1.2.2.5 0 .8l-.4.7-.6.7c-.2.2-.4.4-.2.8.2.4 1 1.7 2.2 2.7 1.5 1.3 2.7 1.7 3.1 1.9.4.2.6.2.8-.1l1.2-1.4c.3-.4.5-.3.9-.2l2.8 1.3c.4.2.7.3.8.4.1.2.1.9-.2 1.8z"/></symbol>
 </svg>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <div class="lbt"><span id="lbcap"></span><button class="x" id="lbx" aria-label="Fechar">✕</button></div>
+  <img id="lbimg" alt="">
+  <div class="lbb"><button id="lbp" aria-label="Foto anterior">←</button><span class="lbc" id="lbn"></span><button id="lbnx" aria-label="Próxima foto">→</button></div>
+</div>
+
 <script>
 {
 /* ===== CONFIGURE AQUI ===== */
@@ -440,6 +462,21 @@ gal.innerHTML = [2, 3, 4, 5, 6].map(i => `<figure><div class="pair" data-f="${i}
   `<div class="last"><h3 style="font-size:30px">A próxima pode ser a sua família</h3><p>Mande 3 fotos de referência e receba o ensaio de Natal com 10 fotos em até 24 horas.</p><a class="btn" href="${link}" target="_blank" rel="noopener">Quero meu ensaio</a></div>`;
 
 document.querySelectorAll('.pair').forEach(el => pair(el, +el.dataset.f));
+/* ampliar ao clicar */
+const lbEl=document.getElementById('lb'),lbImg=document.getElementById('lbimg'),lbN=document.getElementById('lbn'),lbCap=document.getElementById('lbcap');
+let lbList=[],lbI=0,lbLast=null;
+function lbShow(){const im=lbList[lbI];lbImg.src=im.currentSrc||im.src;lbImg.alt=im.alt;lbCap.textContent=im.closest('.mg')?'Ensaio de Natal':(im.src.includes('-antes')?'Antes: foto comum':'Depois: ensaio de Natal');lbN.textContent=(lbI+1)+' / '+lbList.length;}
+function lbOpen(im){const box=im.closest('.mg,.pair,.flow');lbList=[...box.querySelectorAll('img')];lbI=lbList.indexOf(im);lbLast=document.activeElement;lbShow();lbEl.classList.add('on');document.body.style.overflow='hidden';document.getElementById('lbx').focus();}
+function lbClose(){lbEl.classList.remove('on');document.body.style.overflow='';if(lbLast)lbLast.focus();}
+function lbGo(d){lbI=(lbI+d+lbList.length)%lbList.length;lbShow();}
+document.addEventListener('click',e=>{const im=e.target.closest('.mg img,.pp img,.ph img');if(im){e.preventDefault();lbOpen(im);}});
+document.getElementById('lbx').onclick=lbClose;
+document.getElementById('lbp').onclick=()=>lbGo(-1);
+document.getElementById('lbnx').onclick=()=>lbGo(1);
+lbEl.addEventListener('click',e=>{if(e.target===lbEl)lbClose();});
+document.addEventListener('keydown',e=>{if(!lbEl.classList.contains('on'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')lbGo(-1);if(e.key==='ArrowRight')lbGo(1);});
+let tx=null;lbImg.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+lbImg.addEventListener('touchend',e=>{if(tx==null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)lbGo(dx<0?1:-1);tx=null;});
 }
 </script>
 </body>
