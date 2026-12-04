@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natal em Família</title>
+<meta name="description" content="Ensaio fotográfico de Natal com 10 fotos da sua família. Você só manda 3 fotos de referência e recebe o álbum completo em até 24 horas. R$ 99,90.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: a premium Christmas campaign, quiet confidence
+   IDEA a luxury Christmas card: pine green, white paper, red ribbon, a fine gold star
+   PICTURE wide before/after image in a pine band, then 3 photos becoming 10 like contact prints
+   COLOUR pine green and white fields, Christmas red for actions and price, thin gold for detail
+   TYPE Montserrat throughout: sharp, square-cut and very legible
+   LAYOUT centred wordmark; title across the top, wide picture beneath; phone: title, picture, button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1d15);--ink:light-dark(#16231c,#eef3ef);--head:light-dark(#0f3b2a,#f4f7f4);--soft:light-dark(#526058,#a9b9af);--line:light-dark(#dfe7e1,#1f3b2e);--alt:light-dark(#f2f6f2,#0e271c);--green:#0f3b2a;--green2:#0b2e20;--red:light-dark(#b3121f,#e2434f);--gold:#c9a24a;--btn:#b3121f;--btnink:#ffffff}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;border-radius:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,"Helvetica Neue",Arial,sans-serif;font-weight:700;line-height:1.14;letter-spacing:-.02em;color:var(--head);text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,4.8vw,60px)}
+h2{font-size:clamp(28px,3.4vw,42px)}
+h3{font-size:22px}
+p{margin:0}
+b,strong{font-weight:600}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,120px);padding-inline:max(5vw,18px)}
+.alt{background:var(--alt)}
+.center{text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:16px 36px;background:var(--btn);color:var(--btnink);font:600 15px/1.2 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--btn);transition:background .2s,color .2s}
+.btn:hover{background:#8e0e18;border-color:#8e0e18}
+.btn svg{width:20px;height:20px;flex:none}
+a:focus-visible,summary:focus-visible,input:focus-visible~.knob{outline:2px solid var(--gold);outline-offset:4px}
+.small{font-size:14px;color:var(--soft)}
+.nw{white-space:nowrap}
+.rule{width:56px;height:1px;background:var(--ink);margin:28px auto}
+/* nav */
+.top{font-size:14px;font-weight:500;text-align:center;padding:9px 16px;background:var(--red);color:#fff}
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,18px)}
+nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:68px;gap:16px}
+.links{display:flex;gap:26px;flex-wrap:wrap}
+.links a,.navcta{color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.06em}
+.links a:hover{text-decoration:underline;text-underline-offset:5px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:.18em;text-transform:uppercase;color:var(--head);text-decoration:none;white-space:nowrap}
+.navcta{justify-self:end;border-bottom:2px solid var(--red);padding-bottom:2px;font-weight:600}
+.logo svg{width:20px;height:20px;flex:none}
+@media(max-width:860px){nav .wrap{grid-template-columns:1fr auto}.links{display:none}.logo{font-size:17px;letter-spacing:.16em}}
+/* hero */
+.hero{background:var(--green);color:#fff;border-bottom:4px solid var(--red)}
+.hero h1{color:#fff;max-width:18em}
+.hero .star{width:34px;height:34px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.htext{display:grid;justify-items:start;gap:22px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.heropic{max-width:620px;justify-self:center}}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);max-width:40em;color:#d3e2d8}
+.hero .lead b{color:#fff}
+.hero .small,.hero .cap{color:#b4cbbd}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid rgba(201,162,74,.6);border-bottom:1px solid rgba(201,162,74,.6);width:100%;margin:4px 0}
+.facts div{padding:18px 12px;display:grid;gap:2px;border-left:1px solid rgba(255,255,255,.18)}
+.facts div:nth-child(odd){border-left:0;padding-left:0}
+.facts div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.18)}
+.facts strong{font-size:clamp(22px,2.4vw,30px);font-weight:700;line-height:1.1}
+.facts .price strong{color:var(--gold)}
+.facts span{font-size:14px;color:#b4cbbd}
+.heropic{width:100%}
+.cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin-top:12px;text-align:left}
+/* compare */
+.pair{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.pp{position:relative;margin:0;aspect-ratio:3/4;overflow:hidden;background:#111}
+.pp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pair .ilu{bottom:10px;right:10px}
+.lbl{position:absolute;top:10px;z-index:2;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;background:#fff;color:#111;pointer-events:none}
+.lbl.a{left:10px}
+.lbl.d{left:10px;background:#b3121f;color:#fff}
+.ilu{position:absolute;bottom:12px;right:14px;z-index:2;font-size:13px;color:#fff;background:rgba(0,0,0,.55);padding:3px 9px;pointer-events:none}
+/* entenda */
+.head::before{content:"";width:22px;height:22px;background:var(--gold);clip-path:polygon(50% 0,61% 38%,100% 38%,69% 61%,80% 100%,50% 76%,20% 100%,31% 61%,0 38%,39% 38%)}
+.head{display:grid;gap:14px;justify-items:center;text-align:center;margin-bottom:clamp(36px,5vw,64px)}
+.head p{color:var(--soft);max-width:38em}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);max-width:900px;margin:0 auto;gap:clamp(18px,3vw,40px);align-items:center}
+.flow h3{margin-bottom:14px;font-size:19px}
+.ph{position:relative;aspect-ratio:3/4;overflow:hidden;background:#111}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ph .ilu{bottom:10px;right:10px}
+.arrow{font-size:40px;line-height:1;color:var(--red);font-weight:500}
+.flow p{margin-top:12px;font-size:15px;color:var(--soft)}
+@media(max-width:820px){.flow{grid-template-columns:minmax(0,1fr)}.arrow{transform:rotate(90deg);justify-self:center}}
+.sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(36px,5vw,56px);border-top:2px solid var(--green)}
+.sum div{padding:20px 18px 0 0}
+.sum dt{font-size:14px;color:var(--red);font-weight:600;margin-bottom:4px}
+.sum dd{margin:0;font-size:17px;font-weight:500}
+@media(max-width:820px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* recebe */
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:18px 0;border-bottom:1px solid var(--line)}
+.list li:first-child{border-top:1px solid var(--line)}
+.list .m{font-size:18px;font-weight:700;line-height:1.5;color:var(--red)}
+.list.no .m{color:var(--soft)}
+.list b{display:block;font-size:17px}
+.list span.t{color:var(--soft);font-size:15px}
+.two h2{margin-bottom:28px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,4vw,56px);border-top:2px solid var(--green)}
+.steps div{padding-top:24px;display:grid;gap:10px;align-content:start}
+.steps .n{font-size:48px;font-weight:700;line-height:1;color:var(--red)}
+.steps p{color:var(--soft)}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+.check{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);background:var(--bg)}
+.check>div{padding:26px}
+.check>div+div{border-left:1px solid var(--line)}
+.check h3{font-size:19px;margin-bottom:12px}
+.check>div+div h3{color:var(--red)}
+.check ul{margin:0;padding-left:18px;display:grid;gap:6px}
+@media(max-width:700px){.check{grid-template-columns:minmax(0,1fr)}.check>div+div{border-left:0;border-top:1px solid var(--line)}}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,40px) clamp(18px,3vw,32px)}
+.gal figure{margin:0}
+#antes-depois{background:var(--green);color:#fff}
+#antes-depois h2{color:#fff}
+#antes-depois .head p,#antes-depois .small{color:#b4cbbd}
+.gal figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;color:#b4cbbd;padding-top:12px;border-top:1px solid rgba(201,162,74,.5);margin-top:12px}
+.gal figcaption b{color:#fff}
+.gal .last{display:grid;align-content:center;justify-items:start;gap:18px;padding:clamp(24px,4vw,48px);background:var(--red);color:#fff}
+.gal .last h3{color:#fff}
+.gal .last p{color:#ffe3e5}
+.gal .last .btn{background:#fff;color:#b3121f;border-color:#fff}
+.gal .last .btn:hover{background:var(--green);color:#fff;border-color:var(--green)}
+@media(max-width:820px){.gal{grid-template-columns:minmax(0,1fr)}}
+/* offer */
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:2px solid var(--green);background:var(--bg)}
+.offer>div{padding:clamp(28px,4vw,56px)}
+.offer>div+div{border-left:1px solid var(--line);display:grid;gap:20px;align-content:center}
+.offer .val{font-size:clamp(52px,6vw,76px);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--red)}
+.offer .val small{font-size:.4em}
+.offer ul{margin:0;padding-left:18px;display:grid;gap:8px}
+@media(max-width:820px){.offer{grid-template-columns:minmax(0,1fr)}.offer>div+div{border-left:0;border-top:1px solid var(--line)}}
+.guar{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;max-width:820px;margin:clamp(40px,5vw,64px) auto 0}
+.seal{width:100px;height:100px;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:4px;display:grid;place-items:center;text-align:center;font-size:13px;font-weight:700;color:var(--red);line-height:1.25;padding:8px}
+.guar p{color:var(--soft)}
+/* faq */
+.faq{max-width:860px;margin:0 auto}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:600;font-size:18px;color:var(--head);padding:22px 40px 22px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:18px;font-weight:400;font-size:28px;color:var(--red)}
+details[open] summary::after{content:"−"}
+details p{color:var(--soft);padding:0 0 22px;max-width:46em}
+/* final */
+.final{background:var(--red);color:#fff}
+.final h2{color:#fff}
+.final .wrap{display:grid;justify-items:center;text-align:center;gap:22px}
+.final p{color:#ffe3e5;max-width:34em}
+.final .btn{background:#fff;color:#b3121f;border-color:#fff}
+.final .btn:hover{background:var(--green);color:#fff;border-color:var(--green)}
+footer{background:var(--green2);font-size:14px;color:#b4cbbd;padding:28px max(5vw,18px)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#fff}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;background:#1faa53;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.float svg{width:28px;height:28px}
+/* celular */
+@media(max-width:560px){
+body{font-size:16px}
+.top{font-size:12.5px;padding:8px 12px}
+nav{padding:0 14px}
+nav .wrap{min-height:58px;gap:10px}
+.logo{font-size:14px;letter-spacing:.1em;gap:8px}
+.logo svg{width:16px;height:16px}
+.navcta{font-size:13px;letter-spacing:.02em;white-space:nowrap}
+.band{padding-inline:16px}
+.hero h1{font-size:30px}
+.htext{gap:18px}
+.btn{width:100%;padding:16px 18px;letter-spacing:.04em;font-size:14px}
+.facts div{padding:14px 10px}
+.facts strong{font-size:22px}
+.facts span{font-size:13px}
+.lbl{font-size:10px;padding:4px 8px;top:8px}
+.lbl.a,.lbl.d{left:8px}
+.ilu{font-size:11px;bottom:8px;right:8px}
+.cap{font-size:13px}
+.gal figcaption{font-size:14px}
+.gal .last h3{font-size:26px!important}
+.sum div{padding:16px 12px 0 0}
+.sum dd{font-size:15px}
+.steps .n{font-size:40px}
+.check>div{padding:20px}
+.offer>div{padding:22px}
+.guar{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:18px}
+summary{font-size:16px;padding:18px 36px 18px 0}
+summary::after{top:13px}
+footer .wrap{flex-direction:column;align-items:flex-start;gap:8px}
+footer{padding-bottom:90px}
+.float{width:54px;height:54px;right:14px;bottom:14px}
+}
+@media(max-width:360px){.top{font-size:11.5px;padding:8px 6px}.logo{font-size:13px;letter-spacing:.06em}.navcta{font-size:12px}.hero h1{font-size:27px}}
+</style>
+</head>
+<body>
+
+<div class="top">Pedidos de Natal abertos · entrega em até 24 horas</div>
+
+<nav>
+  <div class="wrap">
+    <div class="links">
+      <a href="#entenda">Como é</a>
+      <a href="#antes-depois">Antes e depois</a>
+      <a href="#oferta">Valor</a>
+    </div>
+    <a class="logo" href="#topo"><svg viewBox="0 0 20 20"><path d="m10 0 2.4 7.3H20l-6.2 4.5 2.4 7.4L10 14.6l-6.2 4.6 2.4-7.4L0 7.3h7.6z" fill="#c9a24a"/></svg>Natal em Família</a>
+    <a class="navcta js-wa" href="#">Fazer pedido</a>
+  </div>
+</nav>
+
+<header class="band hero" id="topo">
+  <div class="wrap">
+   <div class="htext">
+    <svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="m10 0 2.4 7.3H20l-6.2 4.5 2.4 7.4L10 14.6l-6.2 4.6 2.4-7.4L0 7.3h7.6z" fill="#c9a24a"/></svg>
+    <h1>O ensaio fotográfico de Natal da sua família, com 10 fotos, sem sair de casa.</h1>
+    <p class="lead">Você só manda <b>3 fotos de referência</b> da família, tiradas no celular. A partir delas, a nossa equipe produz o seu <b>ensaio de Natal completo: um álbum com 10 fotos realistas</b>, com o <b>rosto de cada pessoa preservado</b> e qualidade de foto profissional. Em até 24 horas o álbum chega no seu WhatsApp.</p>
+    <div class="facts">
+      <div><strong>3 fotos</strong><span>de referência que você manda</span></div>
+      <div><strong>10 fotos</strong><span>no seu ensaio de Natal</span></div>
+      <div><strong>24 horas</strong><span>prazo máximo de entrega</span></div>
+      <div class="price"><strong class="nw">R$ 99,90</strong><span>pelo ensaio completo</span></div>
+    </div>
+    <a class="btn js-wa" href="#"><svg viewBox="0 0 32 32"><use href="#wa"/></svg>Quero meu ensaio de Natal</a>
+    <p class="small">Você fala com uma pessoa da nossa equipe. O pagamento é combinado no WhatsApp.</p>
+   </div>
+    <div class="heropic">
+      <div class="pair" data-f="0"></div>
+      <div class="cap"><span>À esquerda a foto comum, à direita uma foto do ensaio de Natal.</span><span>Imagem ilustrativa</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band alt" id="entenda">
+  <div class="wrap">
+    <div class="head">
+      <h2>Entenda em 10 segundos</h2>
+      <p>Sem estúdio, sem fotógrafo, sem sair de casa. Veja exatamente o que entra e o que sai.</p>
+    </div>
+    <div class="flow">
+      <div>
+        <h3>Você manda 3 fotos comuns, como esta</h3>
+        <div class="ph"><img src="fotos/familia2-antes.jpg" alt="Foto comum de uma família de quatro pessoas tomando sorvete na praça" loading="lazy"><span class="ilu">Imagem ilustrativa</span></div>
+        <p>Fotos da família tiradas no celular. Pode ser no parque, na praia, em casa. Elas servem para a gente conhecer o rosto de cada um.</p>
+      </div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div>
+        <h3>E recebe 10 fotos de Natal, como esta</h3>
+        <div class="ph"><img src="fotos/familia2-depois.jpg" alt="A mesma família num ensaio de Natal em tons de bege, ao lado de uma árvore dourada" loading="lazy"><span class="ilu">Imagem ilustrativa</span></div>
+        <p>Um álbum com 10 fotos da mesma família, em cenários e poses diferentes.</p>
+      </div>
+    </div>
+    <dl class="sum">
+      <div><dt>Você manda</dt><dd>3 fotos de referência</dd></div>
+      <div><dt>Você recebe</dt><dd>Ensaio de Natal com 10 fotos</dd></div>
+      <div><dt>Quanto custa</dt><dd>R$ 99,90 o ensaio completo</dd></div>
+      <div><dt>Quando chega</dt><dd>Em até 24 horas, no WhatsApp</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="antes-depois">
+  <div class="wrap">
+    <div class="head">
+      <h2>Veja a diferença</h2>
+      <p>À esquerda a foto comum da família, à direita uma foto do ensaio de Natal.</p>
+    </div>
+    <div class="gal" id="gal"></div>
+    <p class="small center" style="margin-top:28px">Todas as imagens desta página são ilustrativas e mostram o tipo de transformação feita no pack.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>O que você recebe</h2>
+      <ul class="list">
+        <li><span class="m">✓</span><div><b>Um ensaio de Natal com 10 fotos diferentes</b><span class="t">Não é 1 foto repetida. É um álbum completo, com cenários, poses e enquadramentos variados.</span></div></li>
+        <li><span class="m">✓</span><div><b>O rosto de cada pessoa preservado</b><span class="t">Quem vê a foto reconhece vocês na hora.</span></div></li>
+        <li><span class="m">✓</span><div><b>Fotos realistas</b><span class="t">Com luz, sombra e nitidez de foto profissional. Nada de desenho ou aparência de montagem.</span></div></li>
+        <li><span class="m">✓</span><div><b>Alta resolução</b><span class="t">Boa para Instagram, WhatsApp, quadro na parede e cartão de Natal.</span></div></li>
+        <li><span class="m">✓</span><div><b>Cenários de Natal completos</b><span class="t">Árvore iluminada, lareira, neve e mesa de ceia.</span></div></li>
+        <li><span class="m">✓</span><div><b>Cada foto revisada pela nossa equipe</b><span class="t">Nada é enviado sem passar por conferência.</span></div></li>
+        <li><span class="m">✓</span><div><b>Entrega em até 24 horas</b><span class="t">Direto no seu WhatsApp. Não precisa baixar app nem criar conta.</span></div></li>
+      </ul>
+    </div>
+    <div>
+      <h2>O que você não precisa</h2>
+      <ul class="list no">
+        <li><span class="m">✕</span><div><b>Ir a um estúdio</b></div></li>
+        <li><span class="m">✕</span><div><b>Contratar fotógrafo</b></div></li>
+        <li><span class="m">✕</span><div><b>Comprar roupa combinando</b></div></li>
+        <li><span class="m">✕</span><div><b>Montar árvore ou cenário</b></div></li>
+        <li><span class="m">✕</span><div><b>Juntar todo mundo no mesmo dia</b></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="como">
+  <div class="wrap">
+    <div class="head"><h2>Como funciona</h2></div>
+    <div class="steps">
+      <div><span class="n">1</span><h3>Chame no WhatsApp</h3><p>Clique no botão e fale com uma pessoa da nossa equipe. A gente tira suas dúvidas e confirma o pedido.</p></div>
+      <div><span class="n">2</span><h3>Faça o pagamento</h3><p>Você paga R$ 99,90 pelo ensaio completo, direto pelo WhatsApp, do jeito combinado com a equipe.</p></div>
+      <div><span class="n">3</span><h3>Mande 3 fotos de referência</h3><p>Três fotos da família em que o rosto de todo mundo aparece bem. Veja abaixo quais fotos funcionam melhor.</p></div>
+      <div><span class="n">4</span><h3>Receba seu ensaio em 24 horas</h3><p>Em até 24 horas o álbum completo, com as 10 fotos do seu ensaio de Natal, chega no seu WhatsApp.</p></div>
+    </div>
+    <div class="check">
+      <div><h3>Que fotos eu mando?</h3><ul><li>Rosto de frente, com luz boa, sem filtro</li><li>Todo mundo da família aparecendo (pode ser em fotos separadas)</li><li>Fotos diferentes entre si</li></ul></div>
+      <div><h3>Evite</h3><ul><li>Óculos escuros ou boné tampando o rosto</li><li>Foto escura, tremida ou muito de longe</li><li>Filtros e efeitos de aplicativo</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="oferta">
+  <div class="wrap">
+    <div class="offer">
+      <div>
+        <h2 style="margin-bottom:20px">Um ensaio de Natal completo, sem o preço de estúdio</h2>
+        <p style="color:var(--soft)">Um ensaio de Natal em estúdio costuma custar várias centenas de reais, além de agenda, deslocamento e roupa combinando. Aqui você recebe o seu ensaio de Natal com 10 fotos sem sair de casa, mandando só 3 fotos de referência.</p>
+      </div>
+      <div>
+        <h3>Ensaio de Natal em Família</h3>
+        <ul>
+          <li>Álbum completo com 10 fotos de Natal diferentes</li>
+          <li>Você só manda 3 fotos de referência</li>
+          <li>Rosto de cada pessoa preservado</li>
+          <li>Fotos realistas em alta resolução</li>
+          <li>Revisão da nossa equipe em cada foto</li>
+          <li>Entrega em até 24 horas no WhatsApp</li>
+        </ul>
+        <div><div class="val">R$ 99<small>,90</small></div><p class="small">Menos de <span class="nw">R$ 10</span> por foto.</p></div>
+        <a class="btn js-wa" href="#"><svg viewBox="0 0 32 32"><use href="#wa"/></svg>Quero meu ensaio de Natal</a>
+      </div>
+    </div>
+    <div class="guar">
+      <div class="seal">Ajuste sem custo</div>
+      <div><h3 style="margin-bottom:6px">Não ficou parecido? A gente ajusta sem custo.</h3><p>Se algum rosto não ficar fiel, é só avisar no WhatsApp que refazemos a foto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="duvidas">
+  <div class="faq">
+    <div class="head"><h2>Perguntas frequentes</h2></div>
+    <details open><summary>As fotos vão ficar parecidas com a gente?</summary><p>Sim. O rosto de cada pessoa é preservado a partir das 3 fotos de referência que você manda. Quanto mais nítidas as fotos, mais fiel o resultado. Se algo não ficar parecido, ajustamos.</p></details>
+    <details><summary>É foto de verdade ou desenho?</summary><p>São fotos realistas, com aparência de foto profissional. Elas são criadas digitalmente a partir das suas fotos, com tratamento de imagem feito pela nossa equipe.</p></details>
+    <details><summary>O que vem no ensaio?</summary><p>Um álbum completo com 10 fotos de Natal diferentes da sua família, com cenários, poses e enquadramentos variados.</p></details>
+    <details><summary>Preciso ir a algum lugar?</summary><p>Não. Tudo é feito pelo WhatsApp. Você manda as fotos e recebe o pack no seu celular.</p></details>
+    <details><summary>Em quanto tempo eu recebo?</summary><p>O álbum completo, com as 10 fotos do ensaio, chega em até 24 horas depois do pagamento e do envio das 3 fotos de referência.</p></details>
+    <details><summary>Serve para imprimir?</summary><p>Sim. As fotos são entregues em alta resolução, boas para quadro, porta-retrato e cartão de Natal.</p></details>
+    <details><summary>Como eu pago?</summary><p>Direto pelo WhatsApp, com a nossa equipe, logo depois do primeiro contato. Assim que o pagamento é confirmado, você manda as 3 fotos de referência.</p></details>
+    <details><summary>Quantas pessoas podem aparecer?</summary><p>O pack é pensado para a família: casal, filhos e até avós. Se a sua família for grande, fale com a gente antes de mandar as fotos.</p></details>
+    <details><summary>O que acontece com as minhas fotos?</summary><p>Elas são usadas só para criar o seu pack. Não publicamos as suas fotos nem o resultado sem a sua autorização.</p></details>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <h2>Este Natal merece um retrato da família inteira</h2>
+    <p>Mande 3 fotos de referência e receba o ensaio de Natal completo, com 10 fotos, em até 24 horas, por <span class="nw">R$ 99,90</span>.</p>
+    <a class="btn js-wa" href="#"><svg viewBox="0 0 32 32"><use href="#wa"/></svg>Quero meu ensaio de Natal</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Natal em Família. Imagens desta página são ilustrativas.</span>
+    <span>WhatsApp: <a class="js-wa js-num" href="#"></a></span>
+  </div>
+</footer>
+
+<a class="float js-wa" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><use href="#wa"/></svg></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 2.7C8.7 2.7 2.8 8.6 2.8 15.9c0 2.5.7 4.9 2 7L2.7 29.3l6.6-2.1a13.2 13.2 0 0 0 6.7 1.8c7.3 0 13.2-5.9 13.2-13.2S23.3 2.7 16 2.7zm7.7 18.7c-.3.9-1.9 1.8-2.6 1.8-.7.1-1.3.3-4.4-.9-3.7-1.5-6.1-5.3-6.3-5.5-.2-.2-1.5-2-1.5-3.9s1-2.8 1.3-3.2c.3-.4.8-.5 1-.5h.8c.2 0 .6-.1.9.7l1.2 2.9c.1.2.2.5 0 .8l-.4.7-.6.7c-.2.2-.4.4-.2.8.2.4 1 1.7 2.2 2.7 1.5 1.3 2.7 1.7 3.1 1.9.4.2.6.2.8-.1l1.2-1.4c.3-.4.5-.3.9-.2l2.8 1.3c.4.2.7.3.8.4.1.2.1.9-.2 1.8z"/></symbol>
+</svg>
+
+<script>
+{
+/* ===== CONFIGURE AQUI ===== */
+const WHATSAPP = '5519987271307';  // seu número com DDI + DDD, só números
+const MENSAGEM = 'Olá! Quero o ensaio de Natal com 10 fotos por R$ 99,90. Como faço o pagamento e o envio das 3 fotos?';
+/* Fotos: pasta "fotos", familia1-antes.jpg / familia1-depois.jpg ... familia7. Familia 1 = topo, 2 = "Entenda", 3 a 7 = galeria */
+
+const link = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(MENSAGEM);
+document.querySelectorAll('.js-wa').forEach(a => { a.href = link; a.target = '_blank'; a.rel = 'noopener'; });
+const n = WHATSAPP.replace(/^55(\d\d)(\d{4,5})(\d{4})$/, '($1) $2-$3');
+document.querySelectorAll('.js-num').forEach(a => a.textContent = n);
+
+const FAMS = [
+  { cap: 'Casal e bebê', from: 'Piquenique no parque', alt: 'casal com bebê' },
+  { cap: 'Casal e 2 filhos', from: 'Sorveteria da praça', alt: 'casal com dois filhos' },
+  { cap: 'Casal e bebê', from: 'Passeio no shopping', alt: 'casal com bebê' },
+  { cap: 'Casal e filha', from: 'Jantar no restaurante', alt: 'casal com filha' },
+  { cap: 'Pai e 2 filhos', from: 'Tarde no parquinho', alt: 'pai com dois filhos' },
+  { cap: 'Casal e 2 filhos', from: 'Calçadão da praia', alt: 'casal com dois filhos' },
+  { cap: 'Casal e filho', from: 'Churrasco em casa', alt: 'casal com filho' }
+];
+
+function pair(el, i) {
+  const f = FAMS[i], n = i + 1, lazy = i ? ' loading="lazy"' : '';
+  el.innerHTML =
+    `<figure class="pp"><img src="fotos/familia${n}-antes.jpg" alt="Foto comum: ${f.alt}, ${f.from.toLowerCase()}"${lazy}><span class="lbl a">Antes</span></figure>` +
+    `<figure class="pp"><img src="fotos/familia${n}-depois.jpg" alt="Ensaio de Natal: ${f.alt}"${lazy}><span class="lbl d">Depois</span></figure>` +
+    `<span class="ilu">Imagem ilustrativa</span>`;
+}
+
+const gal = document.getElementById('gal');
+gal.innerHTML = [2, 3, 4, 5, 6].map(i => `<figure><div class="pair" data-f="${i}"></div><figcaption><b>${FAMS[i].cap}</b><span>${FAMS[i].from} → Natal</span></figcaption></figure>`).join('') +
+  `<div class="last"><h3 style="font-size:30px">A próxima pode ser a sua família</h3><p>Mande 3 fotos de referência e receba o ensaio de Natal com 10 fotos em até 24 horas.</p><a class="btn" href="${link}" target="_blank" rel="noopener">Quero meu ensaio</a></div>`;
+
+document.querySelectorAll('.pair').forEach(el => pair(el, +el.dataset.f));
+}
+</script>
+</body>
+</html>
