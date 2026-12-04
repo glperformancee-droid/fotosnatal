@@ -253,6 +253,23 @@ footer{padding-bottom:90px}
 footer{padding-bottom:110px}
 }
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2106195746577515');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2106195746577515&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
@@ -465,6 +482,7 @@ const MENSAGEM = 'Olá! Quero o ensaio de Natal com 10 fotos por R$ 99,90. Como 
 
 const link = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(MENSAGEM);
 document.querySelectorAll('.js-wa').forEach(a => { a.href = link; a.target = '_blank'; a.rel = 'noopener'; });
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="https://wa.me/"]'); if (a && window.fbq) fbq('track', 'Contact', { content_name: 'Ensaio de Natal', value: 99.90, currency: 'BRL' }); });
 const n = WHATSAPP.replace(/^55(\d\d)(\d{4,5})(\d{4})$/, '($1) $2-$3');
 document.querySelectorAll('.js-num').forEach(a => a.textContent = n);
 
