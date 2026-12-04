@@ -69,6 +69,12 @@ nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min
 .facts span{font-size:14px;color:#b4cbbd}
 .heropic{width:100%}
 .cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin-top:12px;text-align:left}
+.more{margin-top:22px;padding-top:18px;border-top:1px solid rgba(201,162,74,.6)}
+.mt{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap;margin-bottom:12px;font-size:14px;color:#b4cbbd}
+.mt b{color:var(--gold);font-size:15px;letter-spacing:.04em}
+.mg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.mg .lbl{font-size:9px;padding:3px 6px;top:6px;left:6px;letter-spacing:.12em}
+@media(max-width:480px){.mg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* compare */
 .pair{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 .pp{position:relative;margin:0;aspect-ratio:3/4;overflow:hidden;background:#111}
@@ -237,6 +243,15 @@ footer{padding-bottom:90px}
     <div class="heropic">
       <div class="pair" data-f="0"></div>
       <div class="cap"><span>À esquerda a foto comum, à direita uma foto do ensaio de Natal.</span><span>Imagem ilustrativa</span></div>
+      <div class="more">
+        <p class="mt"><b>+ fotos do mesmo ensaio</b><span>Mesma família, cenários e poses diferentes</span></p>
+        <div class="mg">
+          <figure class="pp"><img src="fotos/familia1-extra1.jpg" alt="Ensaio de Natal: casal e bebê deitados no sofá, um sobre o outro"><span class="lbl d">Depois</span></figure>
+          <figure class="pp"><img src="fotos/familia1-extra2.jpg" alt="Ensaio de Natal: casal sentado no sofá olhando para o bebê"><span class="lbl d">Depois</span></figure>
+          <figure class="pp"><img src="fotos/familia1-extra3.jpg" alt="Ensaio de Natal: bebê em pé no sofá entre os pais"><span class="lbl d">Depois</span></figure>
+          <figure class="pp"><img src="fotos/familia1-extra4.jpg" alt="Ensaio de Natal: casal em pé com o bebê no colo, árvores e lanternas ao fundo"><span class="lbl d">Depois</span></figure>
+        </div>
+      </div>
     </div>
   </div>
 </header>
